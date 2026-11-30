@@ -103,4 +103,8 @@ dialog:has(#mine) .content h2,dialog:has(#mine) .content h3{font-size:18px;margi
 #modal #close:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media(hover:hover){#modal #close:hover{background:rgba(255,255,255,.25)}}
 #modal #close:active{background:rgba(255,255,255,.32)}
+/* Clear polished glass exit */
+#modal #close{background:linear-gradient(165deg,rgba(255,255,255,.13),rgba(255,255,255,.015) 42%,rgba(255,255,255,.035) 75%,rgba(255,255,255,.12));-webkit-backdrop-filter:blur(2px) saturate(175%);backdrop-filter:blur(2px) saturate(175%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25),inset 0 1.5px 1px rgba(255,255,255,.65),inset 1px 0 2px rgba(255,255,255,.22),inset 0 -1.5px 1px rgba(255,255,255,.38),inset 0 -4px 5px rgba(0,0,0,.18),0 3px 8px rgba(0,0,0,.22);text-shadow:0 1px 3px #0009}
+@media(hover:hover){#modal #close:hover{background:rgba(255,255,255,.10)}}
+#modal #close:active{background:rgba(255,255,255,.16)}
 </style><div id="stage" aria-label="3D 전시장"></div><div id="loading">SMILE TRAIN LAB · 공간 로딩 중…</div><div id="nav"><button id="home">↖ 전체 공간</button><button data-open="masks">가면</button><button data-open="posters">포스터</button><button data-open="train">웃음 훈련</button><button data-open="archive">결과 카드</button></div><div id="tip">SMILE TRAIN LAB · 드래그하여 시점 이동 · 작품을 클릭하세요</div><dialog id="modal"><button class="close" id="close">✕ 전시장</button><div class="content" id="content"></div></dialog><video id="video" playsinline muted></video><script type="module" src="app.js?v=mobile2"></script><script type="module" src="gallery.js?v=public1"></script></html>
