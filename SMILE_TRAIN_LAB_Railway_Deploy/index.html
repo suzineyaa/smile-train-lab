@@ -61,4 +61,6 @@ dialog:has(#mine) .content h2,dialog:has(#mine) .content h3{font-size:18px;margi
 #modal:has(#maskcanvas) #maskcanvas{grid-row:1/5;height:65dvh}
 #modal:has(#maskcanvas) #viewMask,#modal:has(#maskcanvas) #tryMask{white-space:nowrap;font-size:clamp(9px,1.5vw,12px);padding:7px 3px!important;min-width:0;box-sizing:border-box;text-align:center}
 #modal:has(#maskcanvas) #tryMask{color:#111}
+}@media (pointer:fine){
+#modal:not(:has(.pink,.welcome,.intro,.live)){border-radius:16px}
 }</style><div id="stage" aria-label="3D 전시장"></div><div id="loading">SMILE TRAIN LAB · 공간 로딩 중…</div><div id="nav"><button id="home">↖ 전체 공간</button><button data-open="masks">가면</button><button data-open="posters">포스터</button><button data-open="train">웃음 훈련</button><button data-open="archive">결과 카드</button></div><div id="tip">SMILE TRAIN LAB · 드래그하여 시점 이동 · 작품을 클릭하세요</div><dialog id="modal"><button class="close" id="close">✕ 전시장</button><div class="content" id="content"></div></dialog><video id="video" playsinline muted></video><script type="module" src="app.js?v=mobile2"></script><script type="module" src="gallery.js?v=public1"></script></html>
